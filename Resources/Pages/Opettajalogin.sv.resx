@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Lärarinloggning</value></data>
+  <data name="LoginTitle"><value>Logga in</value></data>
+  <data name="UsernameLabel"><value>Användarnamn</value></data>
+  <data name="UsernamePlaceholder"><value>Användarnamn</value></data>
+  <data name="UsernameRequired"><value>Användarnamn är obligatoriskt.</value></data>
+  <data name="PasswordLabel"><value>Lösenord</value></data>
+  <data name="PasswordPlaceholder"><value>Lösenord</value></data>
+  <data name="PasswordRequired"><value>Lösenord är obligatoriskt.</value></data>
+  <data name="LoginButton"><value>Logga in</value></data>
+  <data name="LoginError"><value>Ogiltig inloggning. Kontrollera användarnamn och lösenord.</value></data>
+  <data name="BackToIndex"><value>Tillbaka till startsidan</value></data>
+</root>

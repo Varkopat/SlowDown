@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="InvalidCredentials"><value>Virheellinen tunnus tai salasana.</value></data>
+<data name="PasswordNotInitialized"><value>Salasanaa ei ole vielä asetettu. Ota yhteys järjestelmän ylläpitäjään.</value></data>
+
+</root>

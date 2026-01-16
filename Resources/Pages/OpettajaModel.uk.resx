@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequiredMessage"><value>Назву курсу необхідно вказати.</value></data>
+<data name="AutoKeyCreatedMessage"><value>Автоматичний ключ створено для курсу {0}.</value></data>
+<data name="AutoKeyError"><value>Помилка під час створення автоматичного ключа.</value></data>
+
+<data name="ManualKeyConflictMessage"><value>Не вдалося додати ключ: ключ уже існує.</value></data>
+<data name="ManualKeyCreatedMessage"><value>Ручний ключ додано для курсу {0}.</value></data>
+<data name="ManualKeyError"><value>Потрібен ключ.</value></data>
+
+<data name="DeleteNoKeySelectedMessage"><value>Не вибрано ключ для видалення.</value></data>
+<data name="DeleteSuccessMessage"><value>Ключ {0} видалено назавжди.</value></data>
+<data name="DeleteErrorMessage"><value>Помилка під час видалення ключа {0}.</value></data>
+<data name="DeleteExceptionMessage"><value>Під час видалення сталася помилка.</value></data>
+
+<data name="ExtendMissingDataMessage"><value>Помилка: не вказано дату або ключ.</value></data>
+<data name="ExtendErrorMessage"><value>Помилка при оновленні терміну дії ключа.</value></data>
+<data name="ExtendSuccessMessage"><value>Термін дії оновлено.</value></data>
+
+</root>

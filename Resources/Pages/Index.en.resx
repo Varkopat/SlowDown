@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppTitle"><value>SlowDown</value></data>
+  <data name="AppSubtitle"><value>Real-time slowdown request system for teaching situations</value></data>
+  <data name="JoinClassTitle"><value>Join the classroom</value></data>
+  <data name="EnterKeyLabel"><value>Enter the classroom key:</value></data>
+  <data name="KeyPlaceholder"><value>e.g. ABC123</value></data>
+  <data name="KeyHelp"><value>Your teacher will provide the join key.</value></data>
+  <data name="KeyRequired"><value>The key field is required.</value></data>
+  <data name="JoinButton"><value>Join the classroom</value></data>
+  <data name="TeachersLink"><value>For teachers</value></data>
+</root>

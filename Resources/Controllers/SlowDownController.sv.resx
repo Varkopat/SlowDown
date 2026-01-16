@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="SessionKeyMissing"><value>Sessionsnyckel saknas.</value></data>
+  <data name="NoParticipants"><value>Det finns inga deltagare i sessionen.</value></data>
+  <data name="SlowDownSent"><value>Begäran om nedvarvning har skickats.</value></data>
+</root>

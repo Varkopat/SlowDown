@@ -1,0 +1,297 @@
+﻿@page "/Opettaja"
+@model SlowDown.Pages.OpettajaModel
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Localizer
+@{
+    ViewData["Title"] = Localizer["PageTitle"];
+}
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    .navbar-brand {
+        font-weight: 600;
+    }
+
+    .active-link {
+        font-weight: bold;
+        color: #0d6efd !important;
+    }
+</style>
+
+
+
+<div class="container my-4">
+    <div class="d-flex align-items-center mb-3">
+
+        <h1 class="text-primary mb-0">
+            <i class="bi bi-person-gear"></i> @Localizer["PageTitle"]
+        </h1>
+
+        <div class="ms-auto d-flex gap-2">
+            <a asp-page="/OpettajaVaihdaSalasana" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-key"></i> @Localizer["ChangePasswordLink"]
+            </a>
+
+            <form method="post" asp-page="/Logout">
+                <button type="submit" class="btn btn-outline-danger btn-sm">
+                    <i class="bi bi-box-arrow-right"></i> @Localizer["LogoutLink"]
+                </button>
+            </form>
+        </div>
+    </div>
+
+    @if (Model.PwdChanged && !string.IsNullOrEmpty(Model.PasswordChangedMessage))
+    {
+        <div class="alert alert-success" role="alert">
+            @Model.PasswordChangedMessage
+        </div>
+    }
+</div>
+
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <div class="alert @(Model.IsError ? "alert-danger" : "alert-success")" role="alert" aria-live="polite">
+        @Model.Message
+    </div>
+}
+
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h3 class="text-primary fs-5 mb-3">
+                <i class="bi bi-magic"></i> @Localizer["GenerateKeyTitle"]
+            </h3>
+            <form method="post" asp-page-handler="Generate" class="needs-validation" novalidate>
+                <div class="mb-3">
+                    <label asp-for="CourseName" class="form-label fw-semibold">@Localizer["CourseNameLabel"]</label>
+                    <input asp-for="CourseName" class="form-control" placeholder="@Localizer["CourseNamePlaceholder"]"
+                        required />
+                    <div class="invalid-feedback">@Localizer["CourseNameRequired"]</div>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="ExpiresAtInput" class="form-label fw-semibold">@Localizer["ExpirationLabel"]</label>
+                    <input type="date" asp-for="ExpiresAtInput" class="form-control"
+                        min="@DateTime.Now.ToString("yyyy-MM-dd")" />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-plus-circle"></i> @Localizer["GenerateButton"]
+                </button>
+            </form>
+        </div>
+    </div>
+
+    
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h3 class="text-primary fs-5 mb-3">
+                <i class="bi bi-pencil-square"></i> @Localizer["SetKeyTitle"]
+            </h3>
+            <form method="post" asp-page-handler="Set" class="needs-validation" novalidate>
+                <div class="mb-3">
+                    <label asp-for="CourseName" class="form-label fw-semibold">@Localizer["CourseNameLabel"]</label>
+                    <input asp-for="CourseName" class="form-control" placeholder="@Localizer["CourseNamePlaceholder"]"
+                        required />
+                    <div class="invalid-feedback">@Localizer["CourseNameRequired"]</div>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="ManualKey" class="form-label fw-semibold">@Localizer["ManualKeyLabel"]</label>
+                    <input asp-for="ManualKey" class="form-control" placeholder="@Localizer["ManualKeyPlaceholder"]" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="ExpiresAtInput" class="form-label fw-semibold">@Localizer["ExpirationLabel"]</label>
+                    <input type="date" asp-for="ExpiresAtInput" class="form-control"
+                        min="@DateTime.Now.ToString("yyyy-MM-dd")" />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-check-circle"></i> @Localizer["SetButton"]
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<div class="card mt-5 p-4">
+    <h3 class="text-primary fs-5 mb-3">
+        <i class="bi bi-list-ul"></i> @Localizer["CourseKeysTitle"]
+    </h3>
+
+    <div class="mb-3">
+        <input type="text" id="searchBox" class="form-control" placeholder="🔍 @Localizer["SearchPlaceholder"]"
+            aria-label="@Localizer["SearchAriaLabel"]" />
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th scope="col" onclick="sortByCourseName()" style="cursor:pointer;">
+                        @Localizer["CourseColumn"] <span id="courseSortIcon">↕</span>
+                    </th>
+                    <th scope="col">@Localizer["KeyColumn"]</th>
+                    <th scope="col" onclick="sortByDate()" style="cursor:pointer;">
+                        @Localizer["ExpirationColumn"] <span id="dateSortIcon">↕</span>
+                    </th>
+                    <th scope="col">@Localizer["ActionsColumn"]</th>
+                </tr>
+            </thead>
+            <tbody id="keysTable">
+                @if (Model.CourseKeys != null && Model.CourseKeys.Any())
+                {
+                    foreach (var key in Model.CourseKeys)
+                    {
+                        bool isExpired = key.ExpiresAt.HasValue && key.ExpiresAt.Value < DateTime.UtcNow;
+                        <tr class="course-row @(isExpired ? "table-secondary" : "")"
+                            style="opacity:@(isExpired ? "0.7" : "1");">
+                            
+                            <td>@key.CourseName</td>
+
+                            
+                            <td>
+                                <span class="fw-semibold">@key.Key</span>
+                                <button type="button" class="btn btn-link copyBtn p-0 ms-2" data-key="@key.Key">
+                                    <i class="bi bi-clipboard"></i> @Localizer["CopyButton"]
+                                </button>
+                            </td>
+
+                            
+                            <td>
+                                @if (isExpired)
+                                {
+                                    
+                                    <span class="text-muted fst-italic" data-date="@key.ExpiresAt?.ToUniversalTime().ToString("o")">
+                                        @key.ExpiresAt?.ToLocalTime().ToString("dd.MM.yyyy HH:mm") (@Localizer["ExpiredLabel"])
+                                    </span>
+                                }
+                                else
+                                {
+                                    <form method="post" asp-page-handler="Extend" class="d-inline">
+                                        
+                                        <span data-date="@key.ExpiresAt?.ToUniversalTime().ToString("o")">
+                                            @key.ExpiresAt?.ToLocalTime().ToString("dd.MM.yyyy HH:mm")
+                                        </span>
+
+                                        <input type="hidden" name="KeyToExtend" value="@key.Key" />
+
+                                        
+                                        <input type="date" name="NewExpiresAt" class="auto-date-picker" id="picker-@key.Key"
+                                            style="opacity:0; width:1px; height:1px; position:absolute;"
+                                            value="@key.ExpiresAt?.ToString("yyyy-MM-dd")"
+                                            min="@DateTime.Now.ToString("yyyy-MM-dd")" onchange="this.form.submit()" />
+
+                                        
+                                        <button type="button" class="btn btn-outline-secondary btn-sm open-calendar"
+                                            data-target="picker-@key.Key">
+                                            <i class="bi bi-calendar"></i>
+                                        </button>
+                                    </form>
+                                }
+                            </td>
+
+                            
+                            <td>
+                                <form method="post" asp-page-handler="Delete"
+                                    onsubmit="return confirm('@Localizer["DeleteConfirm"] @key.Key?');">
+                                    <input type="hidden" name="KeyToDelete" value="@key.Key" />
+                                    <button type="submit" class="btn btn-outline-danger btn-sm">
+                                        <i class="bi bi-trash"></i> @Localizer["DeleteButton"]
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">@Localizer["NoKeysFound"]</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+<script>
+    let dateSortAsc = true;
+    let courseSortAsc = true;
+
+    function sortByCourseName() {
+        const table = document.getElementById("keysTable");
+        const rows = Array.from(document.querySelectorAll(".course-row"));
+        rows.sort((a, b) => {
+            const nameA = a.cells[0].textContent.toLowerCase().trim();
+            const nameB = b.cells[0].textContent.toLowerCase().trim();
+            return courseSortAsc ? nameA.localeCompare(nameB) : nameB.localeCompare(nameA);
+        });
+        rows.forEach(r => table.appendChild(r));
+        document.getElementById("courseSortIcon").textContent = courseSortAsc ? "🔼" : "🔽";
+        courseSortAsc = !courseSortAsc;
+    }
+
+    function sortByDate() {
+        const table = document.getElementById("keysTable");
+        const rows = Array.from(document.querySelectorAll(".course-row"));
+        rows.sort((a, b) => {
+            const dateA = new Date(a.cells[2].querySelector("span").dataset.date);
+            const dateB = new Date(b.cells[2].querySelector("span").dataset.date);
+            return dateSortAsc ? dateA - dateB : dateB - dateA;
+        });
+        rows.forEach(r => table.appendChild(r));
+        document.getElementById("dateSortIcon").textContent = dateSortAsc ? "🔼" : "🔽";
+        dateSortAsc = !dateSortAsc;
+    }
+
+    
+    document.getElementById("searchBox").addEventListener("input", function () {
+        const filter = this.value.toLowerCase();
+        const rows = document.querySelectorAll(".course-row");
+        rows.forEach(row => {
+            const courseName = row.cells[0].textContent.toLowerCase();
+            row.style.display = courseName.includes(filter) ? "" : "none";
+        });
+    });
+
+    
+    document.querySelectorAll(".copyBtn").forEach(btn => {
+        btn.addEventListener("click", async () => {
+            const key = btn.getAttribute("data-key");
+            try {
+                await navigator.clipboard.writeText(key);
+                const alertBox = document.createElement("div");
+                alertBox.className = "alert alert-success mt-2";
+                alertBox.textContent = `@Localizer["CopySuccessPrefix"] "${key}" @Localizer["CopySuccessSuffix"]`;
+                btn.closest("td").appendChild(alertBox);
+                setTimeout(() => alertBox.remove(), 2000);
+            } catch {
+                alert("@Localizer["CopyError"]");
+            }
+        });
+    });
+
+
+    document.querySelectorAll(".open-calendar").forEach(button => {
+        button.addEventListener("click", () => {
+            const pickerId = button.dataset.target;
+            const picker = document.getElementById(pickerId);
+            picker.showPicker();
+            picker.addEventListener("change", () => {               
+                picker.form.submit(); 
+            }, { once: true });
+        });
+    });
+
+
+
+</script>

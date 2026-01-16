@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppTitle"><value>SlowDown</value></data>
+  <data name="AppSubtitle"><value>Realtidsystem för att begära långsammare tempo i undervisningen</value></data>
+  <data name="JoinClassTitle"><value>Gå med i klassrummet</value></data>
+  <data name="EnterKeyLabel"><value>Ange klassrumsnyckeln:</value></data>
+  <data name="KeyPlaceholder"><value>T.ex. ABC123</value></data>
+  <data name="KeyHelp"><value>Läraren ger dig en anslutningsnyckel.</value></data>
+  <data name="KeyRequired"><value>Nyckeln måste anges.</value></data>
+  <data name="JoinButton"><value>Gå med i klassrummet</value></data>
+  <data name="TeachersLink"><value>För lärare</value></data>
+</root>

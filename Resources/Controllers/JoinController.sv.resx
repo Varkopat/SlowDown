@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="KeyRequired"><value>Nyckeln är obligatorisk.</value></data>
+  <data name="KeyNotFound"><value>Kursnyckel hittades inte.</value></data>
+  <data name="InvalidKey"><value>Ogiltig nyckel.</value></data>
+  <data name="KeyExpired"><value>Kursnyckeln har löpt ut.</value></data>
+  <data name="JoinedSession"><value>Sessionen har anslutits.</value></data>
+  <data name="KeyNotAvailable"><value>Fel: nyckel är inte aktiv.</value></data>
+  <data name="AdminKeyMissingOrInvalid"><value>Admin-API-nyckeln saknas eller är ogiltig.</value></data>
+
+
+</root>

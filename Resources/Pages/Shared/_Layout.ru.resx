@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="TeachersLink"><value>Для преподавателей</value></data>
+  <data name="PrivacyLink"><value>Политика конфиденциальности</value></data>
+  <data name="AccessibilityLink"><value>Заявление о доступности</value></data>
+</root>

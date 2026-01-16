@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Teacher Login</value></data>
+  <data name="LoginTitle"><value>Sign In</value></data>
+  <data name="UsernameLabel"><value>Username</value></data>
+  <data name="UsernamePlaceholder"><value>Username</value></data>
+  <data name="UsernameRequired"><value>Username is required.</value></data>
+  <data name="PasswordLabel"><value>Password</value></data>
+  <data name="PasswordPlaceholder"><value>Password</value></data>
+  <data name="PasswordRequired"><value>Password is required.</value></data>
+  <data name="LoginButton"><value>Log In</value></data>
+  <data name="LoginError"><value>Invalid login. Please check your username and password.</value></data>
+  <data name="BackToIndex"><value>Back to home page</value></data>
+</root>

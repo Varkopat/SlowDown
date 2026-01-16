@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="SessionKeyMissing"><value>Session key is required.</value></data>
+  <data name="NoParticipants"><value>There are no participants in this session.</value></data>
+  <data name="SlowDownSent"><value>Slow-down request sent.</value></data>
+</root>

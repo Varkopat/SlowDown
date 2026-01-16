@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+ <data name="KeyRequired"><value>Avain on pakollinen.</value></data>
+  <data name="KeyNotFound"><value>Kurssiavainta ei löytynyt.</value></data>
+  <data name="InvalidKey"><value>Virheellinen avain.</value></data>
+  <data name="KeyExpired"><value>Kurssiavain on vanhentunut.</value></data>
+  <data name="JoinedSession"><value>Liitytty istuntoon.</value></data>
+  <data name="KeyNotAvailable"><value>Virhe: avain ei ole käytössä.</value></data>
+  <data name="AdminKeyMissingOrInvalid"><value>Admin-API-avain puuttuu tai on virheellinen.</value></data>
+
+</root> 

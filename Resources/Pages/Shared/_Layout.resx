@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="TeachersLink"><value>Opettajille</value></data>
+  <data name="PrivacyLink"><value>Tietosuoja</value></data>
+  <data name="AccessibilityLink"><value>Saavutettavuusseloste</value></data>
+</root>

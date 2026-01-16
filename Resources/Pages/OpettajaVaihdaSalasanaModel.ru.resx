@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AllFieldsRequired"><value>Все поля обязательны для заполнения.</value></data>
+  <data name="PasswordsDoNotMatch"><value>Новый пароль и подтверждение не совпадают.</value></data>
+  <data name="PasswordNotInitialized"><value>Пароль ещё не установлен. Свяжитесь с администратором системы.</value></data>
+  <data name="CurrentPasswordInvalid"><value>Текущий пароль неверный.</value></data>
+  <data name="PasswordChangeSuccess"><value>Пароль успешно изменён.</value></data>
+</root>

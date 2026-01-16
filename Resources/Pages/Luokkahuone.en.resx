@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Classroom</value></data>
+  <data name="WelcomeTitle"><value>Welcome to the classroom</value></data>
+  <data name="JoinedWithKey"><value>You joined with key</value></data>
+  <data name="NormalStatus"><value>Normal mode</value></data>
+  <data name="SendRequest"><value>Send slowdown request</value></data>
+  <data name="CanSendAgain"><value>You can now send a new slowdown request.</value></data>
+  <data name="WaitXSeconds"><value>Please wait...</value></data>
+  <data name="WaitBeforeNewRequest"><value>Wait before sending a new request.</value></data>
+  <data name="Sending"><value>Sending...</value></data>
+  <data name="RequestSent"><value>Slowdown request sent.</value></data>
+  <data name="UnknownError"><value>Unknown error.</value></data>
+  <data name="SlowModeActive"><value>Slowdown active</value></data>
+  <data name="SlowdownRequested"><value>Slowdown requested - SlowDown</value></data>
+  <data name="BackToIndex"><value>Back to home page</value></data>
+  <data name="CourseLabel"><value>Course:</value></data>
+</root>

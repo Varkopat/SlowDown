@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="InvalidCredentials"><value>Felaktigt användarnamn eller lösenord.</value></data>
+<data name="PasswordNotInitialized"><value>Lösenordet har ännu inte ställts in. Kontakta systemadministratören.</value></data>
+
+</root>

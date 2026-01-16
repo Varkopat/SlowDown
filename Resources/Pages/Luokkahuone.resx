@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Luokkahuone</value></data>
+  <data name="WelcomeTitle"><value>Tervetuloa luokkahuoneeseen</value></data>
+  <data name="JoinedWithKey"><value>Olet liittynyt avaimella</value></data>
+  <data name="NormalStatus"><value>Normaalitila</value></data>
+  <data name="SendRequest"><value>Lähetä hidastuspyyntö</value></data>
+  <data name="CanSendAgain"><value>Voit nyt lähettää uuden hidastuspyynnön.</value></data>
+  <data name="WaitXSeconds"><value>Odota...</value></data>
+  <data name="WaitBeforeNewRequest"><value>Odota ennen uutta pyyntöä.</value></data>
+  <data name="Sending"><value>Lähetetään...</value></data>
+  <data name="RequestSent"><value>Hidastuspyyntö lähetetty.</value></data>
+  <data name="UnknownError"><value>Tuntematon virhe.</value></data>
+  <data name="SlowModeActive"><value>Hidastus päällä</value></data>
+  <data name="SlowdownRequested"><value>Hidastusta pyydetään - SlowDown</value></data>
+  <data name="BackToIndex"><value>Takaisin etusivulle</value></data>
+  <data name="CourseLabel"><value>Kurssi:</value></data>
+</root>

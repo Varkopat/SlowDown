@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequiredMessage"><value>Course name is required.</value></data>
+<data name="AutoKeyCreatedMessage"><value>Automatic key created for course {0}.</value></data>
+<data name="AutoKeyError"><value>Error creating automatic key.</value></data>
+
+<data name="ManualKeyConflictMessage"><value>Failed to add the key: the key already exists.</value></data>
+<data name="ManualKeyCreatedMessage"><value>Manual key added for course {0}.</value></data>
+<data name="ManualKeyError"><value>Key is required.</value></data>
+
+<data name="DeleteNoKeySelectedMessage"><value>No key selected for deletion.</value></data>
+<data name="DeleteSuccessMessage"><value>Key {0} permanently deleted.</value></data>
+<data name="DeleteErrorMessage"><value>Error deleting key {0}.</value></data>
+<data name="DeleteExceptionMessage"><value>An error occurred during deletion.</value></data>
+
+<data name="ExtendMissingDataMessage"><value>Error: missing date or key.</value></data>
+<data name="ExtendErrorMessage"><value>Error updating key expiration date.</value></data>
+<data name="ExtendSuccessMessage"><value>Expiration date updated.</value></data>
+
+</root>

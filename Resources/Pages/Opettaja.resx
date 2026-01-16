@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Opettajan hallintasivu</value></data>
+  <data name="GenerateKeyTitle"><value>Luo automaattinen avain</value></data>
+  <data name="CourseNameLabel"><value>Kurssin nimi</value></data>
+  <data name="CourseNamePlaceholder"><value>Esim. Ohjelmointi 1</value></data>
+  <data name="CourseNameRequired"><value>Kurssin nimi on pakollinen.</value></data>
+  <data name="ExpirationLabel"><value>Voimassaolopäivä</value></data>
+  <data name="GenerateButton"><value>Luo avain</value></data>
+  <data name="SetKeyTitle"><value>Aseta oma avain</value></data>
+  <data name="ManualKeyLabel"><value>Oma avain</value></data>
+  <data name="ManualKeyPlaceholder"><value>Esim. ABC123</value></data>
+  <data name="SetButton"><value>Aseta avain</value></data>
+  <data name="CourseKeysTitle"><value>Kurssien avaimet</value></data>
+  <data name="SearchPlaceholder"><value>Hae kurssia...</value></data>
+  <data name="SearchAriaLabel"><value>Hae kurssin nimellä</value></data>
+  <data name="CourseColumn"><value>Kurssi</value></data>
+  <data name="KeyColumn"><value>Avain</value></data>
+  <data name="ExpirationColumn"><value>Voimassaolo</value></data>
+  <data name="ActionsColumn"><value>Toiminnot</value></data>
+  <data name="CopyButton"><value>Kopioi</value></data>
+  <data name="ExpiredLabel"><value>vanhentunut</value></data>
+  <data name="DeleteConfirm"><value>Haluatko varmasti poistaa avaimen</value></data>
+  <data name="DeleteButton"><value>Poista</value></data>
+  <data name="NoKeysFound"><value>Ei avaimia löytynyt.</value></data>
+  <data name="CopySuccessPrefix"><value>Avain</value></data>
+  <data name="CopySuccessSuffix"><value>kopioitu leikepöydälle!</value></data>
+  <data name="CopyError"><value>Kopiointi epäonnistui.</value></data>
+  <data name="ChangePasswordLink"><value>Muuta salasana</value></data>
+  <data name="LogoutLink"><value>Kirjaudu ulos</value></data>
+</root>

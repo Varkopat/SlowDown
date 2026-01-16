@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Opettajan kirjautuminen</value></data>
+  <data name="LoginTitle"><value>Kirjaudu sisään</value></data>
+  <data name="UsernameLabel"><value>Käyttäjätunnus</value></data>
+  <data name="UsernamePlaceholder"><value>Käyttäjätunnus</value></data>
+  <data name="UsernameRequired"><value>Käyttäjätunnus on pakollinen.</value></data>
+  <data name="PasswordLabel"><value>Salasana</value></data>
+  <data name="PasswordPlaceholder"><value>Salasana</value></data>
+  <data name="PasswordRequired"><value>Salasana on pakollinen.</value></data>
+  <data name="LoginButton"><value>Kirjaudu</value></data>
+  <data name="LoginError"><value>Virheellinen kirjautuminen. Tarkista käyttäjätunnus ja salasana.</value></data>
+  <data name="BackToIndex"><value>Palaa etusivulle</value></data>
+</root>

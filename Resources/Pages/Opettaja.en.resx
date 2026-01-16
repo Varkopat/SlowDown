@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Teacher Control Panel</value></data>
+  <data name="GenerateKeyTitle"><value>Create automatic key</value></data>
+  <data name="CourseNameLabel"><value>Course name</value></data>
+  <data name="CourseNamePlaceholder"><value>e.g. Programming 1</value></data>
+  <data name="CourseNameRequired"><value>Course name is required.</value></data>
+  <data name="ExpirationLabel"><value>Expiration date</value></data>
+  <data name="GenerateButton"><value>Create key</value></data>
+  <data name="SetKeyTitle"><value>Set custom key</value></data>
+  <data name="ManualKeyLabel"><value>Custom key</value></data>
+  <data name="ManualKeyPlaceholder"><value>e.g. ABC123</value></data>
+  <data name="SetButton"><value>Set key</value></data>
+  <data name="CourseKeysTitle"><value>Course keys</value></data>
+  <data name="SearchPlaceholder"><value>Search course...</value></data>
+  <data name="SearchAriaLabel"><value>Search by course name</value></data>
+  <data name="CourseColumn"><value>Course</value></data>
+  <data name="KeyColumn"><value>Key</value></data>
+  <data name="ExpirationColumn"><value>Expiration</value></data>
+  <data name="ActionsColumn"><value>Actions</value></data>
+  <data name="CopyButton"><value>Copy</value></data>
+  <data name="ExpiredLabel"><value>expired</value></data>
+  <data name="DeleteConfirm"><value>Are you sure you want to delete key</value></data>
+  <data name="DeleteButton"><value>Delete</value></data>
+  <data name="NoKeysFound"><value>No keys found.</value></data>
+  <data name="CopySuccessPrefix"><value>Key</value></data>
+  <data name="CopySuccessSuffix"><value>copied to clipboard!</value></data>
+  <data name="CopyError"><value>Copy failed.</value></data>
+  <data name="ChangePasswordLink"><value>Change password</value></data>
+  <data name="LogoutLink"><value>Log out</value></data>
+</root>

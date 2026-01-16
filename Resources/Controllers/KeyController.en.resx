@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+ <data name="CourseNameRequired"><value>The course name is required.</value></data>
+<data name="KeyCannotBeEmpty"><value>The key cannot be empty.</value></data>
+<data name="ExpirationCannotBePast"><value>The expiration date cannot be in the past.</value></data>
+
+<data name="CourseAlreadyHasActiveKey"><value>An active key already exists for this course.</value></data>
+<data name="KeyAlreadyInUse"><value>This key is already in use by another course.</value></data>
+
+<data name="NoKeysFound"><value>No keys found.</value></data>
+<data name="NoKeysForCourse"><value>No keys exist for this course.</value></data>
+
+<data name="KeyDeletedSuccessfully"><value>The key was successfully deleted.</value></data>
+<data name="KeyExpirationUpdated"><value>The key expiration was updated successfully.</value></data>
+
+<data name="NoActiveKey"><value>No active key exists.</value></data>
+<data name="KeyExpired"><value>The key has expired.</value></data>
+
+</root>

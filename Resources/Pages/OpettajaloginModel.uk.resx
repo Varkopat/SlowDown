@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="InvalidCredentials"><value>Неправильне ім'я користувача або пароль.</value></data>
+<data name="PasswordNotInitialized"><value>Пароль ще не встановлено. Зверніться до системного адміністратора.</value></data>
+
+</root>

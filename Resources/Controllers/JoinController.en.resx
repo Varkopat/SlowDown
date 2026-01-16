@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="KeyRequired"><value>The key is required.</value></data>
+  <data name="KeyNotFound"><value>Course key not found.</value></data>
+  <data name="InvalidKey"><value>Invalid key.</value></data>
+  <data name="KeyExpired"><value>The course key has expired.</value></data>
+  <data name="JoinedSession"><value>Joined session.</value></data>
+  <data name="KeyNotAvailable"><value>Error: key is not active.</value></data>
+  <data name="AdminKeyMissingOrInvalid"><value>Admin API key is missing or invalid.</value></data>
+
+</root>

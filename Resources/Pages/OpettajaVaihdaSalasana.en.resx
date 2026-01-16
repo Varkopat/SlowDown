@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="ChangeAdminPasswordTitle"><value>Change admin password</value></data>
+  <data name="CurrentPassword"><value>Current password</value></data>
+  <data name="NewPassword"><value>New password</value></data>
+  <data name="ConfirmNewPassword"><value>Confirm new password</value></data>
+  <data name="SaveNewPassword"><value>Save new password</value></data>
+  <data name="Cancel"><value>Cancel</value></data>
+</root>

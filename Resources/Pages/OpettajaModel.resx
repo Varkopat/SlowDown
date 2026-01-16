@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequiredMessage"><value>Kurssin nimi on pakollinen.</value></data>
+<data name="AutoKeyCreatedMessage"><value>Automaattinen avain luotu kurssille {0}.</value></data>
+<data name="AutoKeyError"><value>Virhe avaimen luonnissa.</value></data>
+
+<data name="ManualKeyConflictMessage"><value>Avaimen lisääminen epäonnistui: avain on jo käytössä.</value></data>
+<data name="ManualKeyCreatedMessage"><value>Manuaalinen avain lisätty kurssille {0}.</value></data>
+<data name="ManualKeyError"><value>Avain on pakollinen.</value></data>
+
+<data name="DeleteNoKeySelectedMessage"><value>Avainta ei valittu poistettavaksi.</value></data>
+<data name="DeleteSuccessMessage"><value>Avain {0} poistettu pysyvästi.</value></data>
+<data name="DeleteErrorMessage"><value>Virhe poistettaessa avainta {0}.</value></data>
+<data name="DeleteExceptionMessage"><value>Poiston yhteydessä tapahtui virhe.</value></data>
+
+<data name="ExtendMissingDataMessage"><value>Virhe: päivämäärä tai avain puuttuu.</value></data>
+<data name="ExtendErrorMessage"><value>Virhe päivitettäessä avaimen voimassaoloaikaa.</value></data>
+<data name="ExtendSuccessMessage"><value>Voimassaoloaika päivitetty.</value></data>
+
+</root>

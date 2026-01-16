@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="SessionKeyMissing"><value>Ключ сеансу відсутній.</value></data>
+  <data name="NoParticipants"><value>У сеансі немає учасників.</value></data>
+  <data name="SlowDownSent"><value>Запит на уповільнення надіслано.</value></data>
+</root>

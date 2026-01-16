@@ -1,0 +1,102 @@
+﻿@page
+@model SlowDown.Pages.OpettajaloginModel
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Localizer
+@{
+    ViewData["Title"] = Localizer["PageTitle"];
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    .login-card {
+        max-width: 400px;
+        margin: 3rem auto;
+        border-radius: 12px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .hero {
+        background-color: #004080;
+        color: white;
+        padding: 1.5rem 0;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+</style>
+
+<section class="hero" role="banner">
+    <div class="container">
+        <h1 class="fw-bold mb-0">SlowDown</h1>
+        <p class="mb-0">@Localizer["PageTitle"]</p>
+    </div>
+</section>
+
+<div class="card login-card p-4" role="form" aria-labelledby="@Localizer["LoginTitle"]">
+    <h2 id="@Localizer["LoginTitle"]" class="text-center text-primary mb-4">
+        <i class="bi bi-person-badge" aria-hidden="true"></i> @Localizer["LoginTitle"]
+    </h2>   
+
+    <form method="post" class="needs-validation" novalidate>
+        <div class="mb-3">
+            <label for="Username" class="form-label fw-semibold">@Localizer["UsernameLabel"]</label>
+            <div class="input-group">
+                <span class="input-group-text" aria-hidden="true"><i class="bi bi-person-fill"></i></span>
+                <input asp-for="Username" id="Username" class="form-control"
+                       placeholder="@Localizer["UsernamePlaceholder"]" required
+                       aria-describedby="usernameError" />
+                <div id="usernameError" class="invalid-feedback">@Localizer["UsernameRequired"]</div>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="Password" class="form-label fw-semibold">@Localizer["PasswordLabel"]</label>
+            <div class="input-group">
+                <span class="input-group-text" aria-hidden="true"><i class="bi bi-lock-fill"></i></span>
+                <input asp-for="Password" id="Password" type="password"
+                       class="form-control" placeholder="@Localizer["PasswordPlaceholder"]" required
+                       aria-describedby="passwordError" />
+                <div id="passwordError" class="invalid-feedback">@Localizer["PasswordRequired"]</div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">
+            <i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> @Localizer["LoginButton"]
+        </button>
+    </form>
+
+    @if (!ModelState.IsValid)
+    {
+        <div class="alert alert-danger mt-3" role="alert" aria-live="polite">
+            @Localizer["LoginError"]
+        </div>
+    }
+
+    <div class="text-center mt-3">
+        <a asp-page="/Index" class="text-decoration-none">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i> @Localizer["BackToIndex"]
+        </a>
+    </div>
+</div>
+
+<script>
+    (() => {
+        'use strict'
+        const forms = document.querySelectorAll('.needs-validation')
+        Array.from(forms).forEach(form => {
+            form.addEventListener('submit', event => {
+                if (!form.checkValidity()) {
+                    event.preventDefault()
+                    event.stopPropagation()
+                }
+                form.classList.add('was-validated')
+            }, false)
+        })
+    })()
+</script>

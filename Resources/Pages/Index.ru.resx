@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppTitle"><value>SlowDown</value></data>
+  <data name="AppSubtitle"><value>Система запросов на замедление в реальном времени для учебных занятий</value></data>
+  <data name="JoinClassTitle"><value>Присоединиться к классу</value></data>
+  <data name="EnterKeyLabel"><value>Введите ключ класса:</value></data>
+  <data name="KeyPlaceholder"><value>Например, ABC123</value></data>
+  <data name="KeyHelp"><value>Учитель предоставит вам ключ для входа.</value></data>
+  <data name="KeyRequired"><value>Необходимо ввести ключ.</value></data>
+  <data name="JoinButton"><value>Войти в класс</value></data>
+  <data name="TeachersLink"><value>Для преподавателей</value></data>
+</root>

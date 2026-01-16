@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Klassrum</value></data>
+  <data name="WelcomeTitle"><value>Välkommen till klassrummet</value></data>
+  <data name="JoinedWithKey"><value>Du har gått med med nyckeln</value></data>
+  <data name="NormalStatus"><value>Normalläge</value></data>
+  <data name="SendRequest"><value>Skicka begäran om att sakta ner</value></data>
+  <data name="CanSendAgain"><value>Du kan nu skicka en ny begäran om att sakta ner.</value></data>
+  <data name="WaitXSeconds"><value>Vänta lite...</value></data>
+  <data name="WaitBeforeNewRequest"><value>Vänta innan du skickar en ny begäran.</value></data>
+  <data name="Sending"><value>Skickar...</value></data>
+  <data name="RequestSent"><value>Begäran om att sakta ner har skickats.</value></data>
+  <data name="UnknownError"><value>Okänt fel.</value></data>
+  <data name="SlowModeActive"><value>Långsamt läge aktivt</value></data>
+  <data name="SlowdownRequested"><value>Långsammare tempo begärt - SlowDown</value></data>
+  <data name="BackToIndex"><value>Tillbaka till startsidan</value></data>
+  <data name="CourseLabel"><value>Kurs:</value></data>
+
+</root>

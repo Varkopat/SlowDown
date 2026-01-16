@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="ChangeAdminPasswordTitle"><value>Змінити пароль адміністратора</value></data>
+  <data name="CurrentPassword"><value>Поточний пароль</value></data>
+  <data name="NewPassword"><value>Новий пароль</value></data>
+  <data name="ConfirmNewPassword"><value>Підтвердіть новий пароль</value></data>
+  <data name="SaveNewPassword"><value>Зберегти новий пароль</value></data>
+  <data name="Cancel"><value>Скасувати</value></data>
+</root>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="SessionKeyMissing"><value>Istunnon avain puuttuu.</value></data>
+  <data name="NoParticipants"><value>Sessiossa ei ole osallistujia.</value></data>
+  <data name="SlowDownSent"><value>Hidastuspyyntö lähetetty.</value></data>
+</root>

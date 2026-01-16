@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="InvalidCredentials"><value>Invalid username or password.</value></data>
+<data name="PasswordNotInitialized"><value>The password has not been set yet. Please contact the system administrator.</value></data>
+
+</root>

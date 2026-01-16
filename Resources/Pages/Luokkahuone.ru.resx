@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Класс</value></data>
+  <data name="WelcomeTitle"><value>Добро пожаловать в класс</value></data>
+  <data name="JoinedWithKey"><value>Вы вошли с ключом</value></data>
+  <data name="NormalStatus"><value>Обычный режим</value></data>
+  <data name="SendRequest"><value>Отправить запрос на замедление</value></data>
+  <data name="CanSendAgain"><value>Теперь вы можете отправить новый запрос на замедление.</value></data>
+  <data name="WaitXSeconds"><value>Подождите __SECONDS__ с</value></data>
+  <data name="WaitBeforeNewRequest"><value>Подождите __SECONDS__ секунд перед новым запросом.</value></data>
+  <data name="Sending"><value>Отправка...</value></data>
+  <data name="RequestSent"><value>Запрос на замедление отправлен.</value></data>
+  <data name="UnknownError"><value>Неизвестная ошибка.</value></data>
+  <data name="SlowModeActive"><value>Замедление активно</value></data>
+  <data name="SlowdownRequested"><value>Запрошено замедление - SlowDown</value></data>
+  <data name="BackToIndex"><value>Назад на главную</value></data>
+  <data name="CourseLabel"><value>Курс:</value></data>
+
+</root>

@@ -1,0 +1,45 @@
+## Build artifacts
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+.history/
+
+## Rider
+.idea/
+
+## Logs
+*.log
+
+## OS generated files
+.DS_Store
+Thumbs.db
+
+## ASP.NET secrets (älä koskaan tallenna oikeita avaimia repoosi)
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+
+## Packages
+*.nupkg
+*.snupkg
+*.tgz
+
+## Node
+node_modules/
+
+## Others
+*.swp
+*.bak
+*.tmp
+*.pid

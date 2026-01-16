@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Клас</value></data>
+  <data name="WelcomeTitle"><value>Ласкаво просимо до класу</value></data>
+  <data name="JoinedWithKey"><value>Ви приєдналися за ключем</value></data>
+  <data name="NormalStatus"><value>Звичайний режим</value></data>
+  <data name="SendRequest"><value>Надіслати запит на уповільнення</value></data>
+  <data name="CanSendAgain"><value>Тепер ви можете надіслати новий запит на уповільнення.</value></data>
+  <data name="WaitXSeconds"><value>Зачекайте __SECONDS__ с</value></data>
+  <data name="WaitBeforeNewRequest"><value>Зачекайте __SECONDS__ секунд перед новим запитом.</value></data>
+  <data name="Sending"><value>Надсилається...</value></data>
+  <data name="RequestSent"><value>Запит на уповільнення надіслано.</value></data>
+  <data name="UnknownError"><value>Невідома помилка.</value></data>
+  <data name="SlowModeActive"><value>Уповільнення активне</value></data>
+  <data name="SlowdownRequested"><value>Запит на уповільнення - SlowDown</value></data>
+  <data name="BackToIndex"><value>Повернутися на головну</value></data>
+  <data name="CourseLabel"><value>Курс:</value></data>
+
+</root>

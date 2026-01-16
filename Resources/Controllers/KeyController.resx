@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequired"><value>Kurssin nimi on pakollinen.</value></data>
+<data name="KeyCannotBeEmpty"><value>Avain ei voi olla tyhjä.</value></data>
+<data name="ExpirationCannotBePast"><value>Voimassaolopäivä ei voi olla menneisyydessä.</value></data>
+
+<data name="CourseAlreadyHasActiveKey"><value>Kurssille on jo aktiivinen avain.</value></data>
+<data name="KeyAlreadyInUse"><value>Avain on jo käytössä toisella kurssilla.</value></data>
+
+<data name="NoKeysFound"><value>Yhtään avainta ei löytynyt.</value></data>
+<data name="NoKeysForCourse"><value>Kurssilla ei ole avaimia.</value></data>
+
+<data name="KeyDeletedSuccessfully"><value>Avain poistettiin onnistuneesti.</value></data>
+<data name="KeyExpirationUpdated"><value>Avaimen voimassaolo päivitetty onnistuneesti.</value></data>
+
+<data name="NoActiveKey"><value>Ei voimassa olevaa avainta.</value></data>
+<data name="KeyExpired"><value>Avain on vanhentunut.</value></data>
+
+
+</root>

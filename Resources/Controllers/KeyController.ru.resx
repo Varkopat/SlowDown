@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequired"><value>Название курса обязательно.</value></data>
+<data name="KeyCannotBeEmpty"><value>Ключ не может быть пустым.</value></data>
+<data name="ExpirationCannotBePast"><value>Дата истечения срока не может быть в прошлом.</value></data>
+
+<data name="CourseAlreadyHasActiveKey"><value>Для этого курса уже существует активный ключ.</value></data>
+<data name="KeyAlreadyInUse"><value>Этот ключ уже используется другим курсом.</value></data>
+
+<data name="NoKeysFound"><value>Ключи не найдены.</value></data>
+<data name="NoKeysForCourse"><value>Для этого курса нет ключей.</value></data>
+
+<data name="KeyDeletedSuccessfully"><value>Ключ успешно удалён.</value></data>
+<data name="KeyExpirationUpdated"><value>Срок действия ключа успешно обновлён.</value></data>
+
+<data name="NoActiveKey"><value>Активного ключа нет.</value></data>
+<data name="KeyExpired"><value>Срок действия ключа истёк.</value></data>
+
+</root>

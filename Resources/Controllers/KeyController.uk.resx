@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequired"><value>Назва курсу є обов’язковою.</value></data>
+<data name="KeyCannotBeEmpty"><value>Ключ не може бути порожнім.</value></data>
+<data name="ExpirationCannotBePast"><value>Дата закінчення терміну дії не може бути в минулому.</value></data>
+
+<data name="CourseAlreadyHasActiveKey"><value>Для цього курсу вже існує активний ключ.</value></data>
+<data name="KeyAlreadyInUse"><value>Цей ключ уже використовується іншим курсом.</value></data>
+
+<data name="NoKeysFound"><value>Ключів не знайдено.</value></data>
+<data name="NoKeysForCourse"><value>Для цього курсу немає ключів.</value></data>
+
+<data name="KeyDeletedSuccessfully"><value>Ключ успішно видалено.</value></data>
+<data name="KeyExpirationUpdated"><value>Строк дії ключа успішно оновлено.</value></data>
+
+<data name="NoActiveKey"><value>Активного ключа не існує.</value></data>
+<data name="KeyExpired"><value>Строк дії ключа минув.</value></data>
+
+
+</root>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequiredMessage"><value>Kursnamn är obligatoriskt.</value></data>
+<data name="AutoKeyCreatedMessage"><value>Automatisk nyckel skapades för kursen {0}.</value></data>
+<data name="AutoKeyError"><value>Ett fel uppstod när den automatiska nyckeln skapades.</value></data>
+
+<data name="ManualKeyConflictMessage"><value>Kunde inte lägga till nyckeln: nyckeln används redan.</value></data>
+<data name="ManualKeyCreatedMessage"><value>Manuell nyckel har lagts till för kursen {0}.</value></data>
+<data name="ManualKeyError"><value>Nyckeln är obligatorisk.</value></data>
+
+<data name="DeleteNoKeySelectedMessage"><value>Ingen nyckel vald för borttagning.</value></data>
+<data name="DeleteSuccessMessage"><value>Nyckel {0} har raderats permanent.</value></data>
+<data name="DeleteErrorMessage"><value>Fel vid borttagning av nyckel {0}.</value></data>
+<data name="DeleteExceptionMessage"><value>Ett fel uppstod vid borttagningen.</value></data>
+
+<data name="ExtendMissingDataMessage"><value>Fel: datum eller nyckel saknas.</value></data>
+<data name="ExtendErrorMessage"><value>Fel vid uppdatering av nyckelns utgångsdatum.</value></data>
+<data name="ExtendSuccessMessage"><value>Utgångsdatum har uppdaterats.</value></data>
+
+</root>

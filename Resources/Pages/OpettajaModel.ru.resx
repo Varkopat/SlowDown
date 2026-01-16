@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequiredMessage"><value>Название курса обязательно.</value></data>
+<data name="AutoKeyCreatedMessage"><value>Автоматический ключ создан для курса {0}.</value></data>
+<data name="AutoKeyError"><value>Ошибка при создании автоматического ключа.</value></data>
+
+<data name="ManualKeyConflictMessage"><value>Не удалось добавить ключ: ключ уже существует.</value></data>
+<data name="ManualKeyCreatedMessage"><value>Ручной ключ добавлен для курса {0}.</value></data>
+<data name="ManualKeyError"><value>Требуется ключ.</value></data>
+
+<data name="DeleteNoKeySelectedMessage"><value>Ключ для удаления не выбран.</value></data>
+<data name="DeleteSuccessMessage"><value>Ключ {0} был окончательно удалён.</value></data>
+<data name="DeleteErrorMessage"><value>Ошибка при удалении ключа {0}.</value></data>
+<data name="DeleteExceptionMessage"><value>Произошла ошибка во время удаления.</value></data>
+
+<data name="ExtendMissingDataMessage"><value>Ошибка: отсутствует дата или ключ.</value></data>
+<data name="ExtendErrorMessage"><value>Ошибка при обновлении срока действия ключа.</value></data>
+<data name="ExtendSuccessMessage"><value>Срок действия обновлён.</value></data>
+
+</root>

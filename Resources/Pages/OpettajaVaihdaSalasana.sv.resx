@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="ChangeAdminPasswordTitle"><value>Byt admin-lösenord</value></data>
+  <data name="CurrentPassword"><value>Nuvarande lösenord</value></data>
+  <data name="NewPassword"><value>Nytt lösenord</value></data>
+  <data name="ConfirmNewPassword"><value>Bekräfta nytt lösenord</value></data>
+  <data name="SaveNewPassword"><value>Spara nytt lösenord</value></data>
+  <data name="Cancel"><value>Avbryt</value></data>
+</root>

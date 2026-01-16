@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="ChangeAdminPasswordTitle"><value>Vaihda admin-salasana</value></data>
+<data name="CurrentPassword"><value>Nykyinen salasana</value></data>
+<data name="NewPassword"><value>Uusi salasana</value></data>
+<data name="ConfirmNewPassword"><value>Vahvista uusi salasana</value></data>
+<data name="SaveNewPassword"><value>Tallenna uusi salasana</value></data>
+<data name="Cancel"><value>Peruuta</value></data>
+</root>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+ <data name="KeyRequired"><value>Ключ є обов’язковим.</value></data>
+  <data name="KeyNotFound"><value>Ключ курсу не знайдено.</value></data>
+  <data name="InvalidKey"><value>Неправильний ключ.</value></data>
+  <data name="KeyExpired"><value>Ключ курсу прострочено.</value></data>
+  <data name="JoinedSession"><value>Сесію приєднано.</value></data>
+  <data name="KeyNotAvailable"><value>Помилка: ключ не активний.</value></data>
+  <data name="AdminKeyMissingOrInvalid"><value>Адміністративний API-ключ відсутній або недійсний.</value></data>
+
+
+</root>

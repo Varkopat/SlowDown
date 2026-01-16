@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Lärarens kontrollpanel</value></data>
+  <data name="GenerateKeyTitle"><value>Skapa automatisk nyckel</value></data>
+  <data name="CourseNameLabel"><value>Kursnamn</value></data>
+  <data name="CourseNamePlaceholder"><value>T.ex. Programmering 1</value></data>
+  <data name="CourseNameRequired"><value>Kursnamn är obligatoriskt.</value></data>
+  <data name="ExpirationLabel"><value>Utgångsdatum</value></data>
+  <data name="GenerateButton"><value>Skapa nyckel</value></data>
+  <data name="SetKeyTitle"><value>Ange egen nyckel</value></data>
+  <data name="ManualKeyLabel"><value>Egen nyckel</value></data>
+  <data name="ManualKeyPlaceholder"><value>T.ex. ABC123</value></data>
+  <data name="SetButton"><value>Ange nyckel</value></data>
+  <data name="CourseKeysTitle"><value>Kursnycklar</value></data>
+  <data name="SearchPlaceholder"><value>Sök kurs...</value></data>
+  <data name="SearchAriaLabel"><value>Sök efter kursnamn</value></data>
+  <data name="CourseColumn"><value>Kurs</value></data>
+  <data name="KeyColumn"><value>Nyckel</value></data>
+  <data name="ExpirationColumn"><value>Utgångsdatum</value></data>
+  <data name="ActionsColumn"><value>Åtgärder</value></data>
+  <data name="CopyButton"><value>Kopiera</value></data>
+  <data name="ExpiredLabel"><value>utgången</value></data>
+  <data name="DeleteConfirm"><value>Vill du verkligen ta bort nyckeln</value></data>
+  <data name="DeleteButton"><value>Ta bort</value></data>
+  <data name="NoKeysFound"><value>Inga nycklar hittades.</value></data>
+  <data name="CopySuccessPrefix"><value>Nyckeln</value></data>
+  <data name="CopySuccessSuffix"><value>har kopierats till urklipp!</value></data>
+  <data name="CopyError"><value>Kopiering misslyckades.</value></data>
+  <data name="ChangePasswordLink"><value>Byt lösenord</value></data>
+  <data name="LogoutLink"><value>Logga ut</value></data>
+</root>

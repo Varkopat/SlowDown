@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Панель викладача</value></data>
+  <data name="GenerateKeyTitle"><value>Створити автоматичний ключ</value></data>
+  <data name="CourseNameLabel"><value>Назва курсу</value></data>
+  <data name="CourseNamePlaceholder"><value>Наприклад, Програмування 1</value></data>
+  <data name="CourseNameRequired"><value>Назва курсу є обов’язковою.</value></data>
+  <data name="ExpirationLabel"><value>Дата та час завершення дії</value></data>
+  <data name="GenerateButton"><value>Створити ключ</value></data>
+  <data name="SetKeyTitle"><value>Встановити власний ключ</value></data>
+  <data name="ManualKeyLabel"><value>Власний ключ</value></data>
+  <data name="ManualKeyPlaceholder"><value>Наприклад, ABC123</value></data>
+  <data name="SetButton"><value>Встановити ключ</value></data>
+  <data name="CourseKeysTitle"><value>Ключі курсів</value></data>
+  <data name="SearchPlaceholder"><value>Пошук курсу...</value></data>
+  <data name="SearchAriaLabel"><value>Пошук за назвою курсу</value></data>
+  <data name="CourseColumn"><value>Курс</value></data>
+  <data name="KeyColumn"><value>Ключ</value></data>
+  <data name="ExpirationColumn"><value>Термін дії</value></data>
+  <data name="ActionsColumn"><value>Дії</value></data>
+  <data name="CopyButton"><value>Копіювати</value></data>
+  <data name="ExpiredLabel"><value>закінчився</value></data>
+  <data name="DeleteConfirm"><value>Ви впевнені, що хочете видалити ключ</value></data>
+  <data name="DeleteButton"><value>Видалити</value></data>
+  <data name="NoKeysFound"><value>Ключів не знайдено.</value></data>
+  <data name="CopySuccessPrefix"><value>Ключ</value></data>
+  <data name="CopySuccessSuffix"><value>скопійовано до буфера обміну!</value></data>
+  <data name="CopyError"><value>Помилка копіювання.</value></data>
+  <data name="ChangePasswordLink"><value>Змінити пароль</value></data>
+  <data name="LogoutLink"><value>Вийти</value></data>
+</root>

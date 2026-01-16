@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="SessionKeyMissing"><value>Ключ сессии отсутствует.</value></data>
+  <data name="NoParticipants"><value>В сессии нет участников.</value></data>
+  <data name="SlowDownSent"><value>Запрос на замедление отправлен.</value></data>
+</root>

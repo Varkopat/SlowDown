@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="PageTitle"><value>Вход для преподавателя</value></data>
+  <data name="LoginTitle"><value>Войти в систему</value></data>
+  <data name="UsernameLabel"><value>Имя пользователя</value></data>
+  <data name="UsernamePlaceholder"><value>Имя пользователя</value></data>
+  <data name="UsernameRequired"><value>Имя пользователя обязательно.</value></data>
+  <data name="PasswordLabel"><value>Пароль</value></data>
+  <data name="PasswordPlaceholder"><value>Пароль</value></data>
+  <data name="PasswordRequired"><value>Пароль обязателен.</value></data>
+  <data name="LoginButton"><value>Войти</value></data>
+  <data name="LoginError"><value>Неверное имя пользователя или пароль.</value></data>
+  <data name="BackToIndex"><value>Назад на главную страницу</value></data>
+</root>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<data name="CourseNameRequired"><value>Kursnamnet är obligatoriskt.</value></data>
+<data name="KeyCannotBeEmpty"><value>Nyckeln får inte vara tom.</value></data>
+<data name="ExpirationCannotBePast"><value>Utgångsdatumet kan inte vara i det förflutna.</value></data>
+
+<data name="CourseAlreadyHasActiveKey"><value>Kursen har redan en aktiv nyckel.</value></data>
+<data name="KeyAlreadyInUse"><value>Nyckeln används redan av en annan kurs.</value></data>
+
+<data name="NoKeysFound"><value>Inga nycklar hittades.</value></data>
+<data name="NoKeysForCourse"><value>Kursen har inga nycklar.</value></data>
+
+<data name="KeyDeletedSuccessfully"><value>Nyckeln har raderats framgångsrikt.</value></data>
+<data name="KeyExpirationUpdated"><value>Nyckelns utgångsdatum har uppdaterats framgångsrikt.</value></data>
+
+<data name="NoActiveKey"><value>Det finns ingen aktiv nyckel.</value></data>
+<data name="KeyExpired"><value>Nyckeln har gått ut.</value></data>
+
+</root>
